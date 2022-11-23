@@ -8,7 +8,7 @@
 * Mario Pérez Coronel
 * Francisco Reyes Madrid
 * Carlos Garrido Rodríguez
-* Mario Rodríguez García
+* [Rodríguez García, Mario](https://github.com/marrodgar62)
 * [Úbeda Ruiz, Álvaro](https://github.com/alvuberui)
 
 # Resumen total de las reuniones del grupo
