@@ -1,0 +1,19 @@
+# Innosoft-evidentia-2
+* **Grupo:** 1
+* **Curso escolar:** 2022/2023
+* **Asignatura:** Evolución y gestión de la configuración
+
+# Miembros del equipo
+| Miembros del equipo  | Implicación |  
+| ------------- | ------------- | 
+| Garrido Rodríguez, Carlos | X  | 
+| Pérez Coronel, Mario | X  | 
+| Reyes Madrid, Francisco  | X  | 
+| Rodríguez Bejarano, Ramón  |  X  | 
+| García Rodríguez, Mario  | X  | 
+| [Úbeda Ruiz, Álvaro](https://github.com/alvuberui) | X  | 
+
+# Enlaces de interés
+* [Aplicación desplegada]()
+* [Repositorio original](https://github.com/drorganvidez/evidentia)
+
