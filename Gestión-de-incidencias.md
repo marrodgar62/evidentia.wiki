@@ -99,6 +99,8 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Estado:** Resuelta
 * **Solución:** Decidí utilizar el ordenador de sobremesa donde funciona mucho mejor.
 
+***
+
 * **ID:** 010
 * **Autor:** Mario Rodríguez García
 * **Tipo:** Código
