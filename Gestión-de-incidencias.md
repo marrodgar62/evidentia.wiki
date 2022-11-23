@@ -36,3 +36,12 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Descripción:** Dado a que en las jornadas más que dinero se maneja objetos materiales (Ej: bocadillos, bolígrafos, etc.) no sabemos si es mejor implementar las finanzas como dinero, o como objetos. Hemos decidido esperar al m2 para consultarlo con el profesor, lo que supondrá un retraso en esta rama de desarrollo.
 * **Estado:** Pendiente
 * **Solución:** 
+
+***
+
+* **ID:** 005
+* **Autor:** Álvaro Úbeda Ruiz
+* **Título:** Retraso por gran carga lectiva
+* **Descripción:** Dado a la gran cantidad de carga lectiva que estamos teniendo todos los miembros de grupo con otras asignaturas, debido a proyectos y exámenes, no está perjudicando el tiempo disponibles para otras asignaturas, como esta, lo cual nos hace ir más lento de lo esperado.
+* **Estado:** Resuelta
+* **Solución:** Optimizar mejor el tiempo, y dejar algunas tareas para el siguiente milestone.
