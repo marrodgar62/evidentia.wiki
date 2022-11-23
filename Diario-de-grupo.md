@@ -1,5 +1,5 @@
 # Información del grupo
-* **Grupo: 1**
+* **Grupo:** 1
 * **Curso escolar:** 2022/2023
 * **Asignatura:** Evolución y Gestión de la Configuración
 
@@ -12,11 +12,11 @@
 * Ramón Rodríguez Bejarano
 
 # Resumen total de las reuniones del grupo
-* **Total de reuniones:** 4
+* **Total de reuniones:** 5
 * **Total de reuniones presenciales:** 1
 * **Total de reuniones virtuales:** 3
 * **Tiempo total empleado en reuniones presenciales:** 25 minutos
-* **Tiempo total empleado en reuniones virtuales:** 4 horas
+* **Tiempo total empleado en reuniones virtuales:** 6 horas
 
 # Acta de acuerdos de las reuniones en las que tomaron decisiones importantes
 * Acta 2022-01:
