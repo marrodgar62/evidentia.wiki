@@ -1,8 +1,9 @@
 # Proceso para la gestión de incidencias
-Para la gestión de incidencias se irán guardando en un registro de incidencias todas ellas, guardando como datos, su id, título, descripción, estado (puede ser pendiente o resuelta) y solución encontrada. Mientras no se encuentre una solución para dicha incidencia, su estado será pendiente, una vez se haya encontrado una solución se añadirá al registro de incidencias y su estado pasará a ser resuelta.
+Para la gestión de incidencias se irán guardando en un registro de incidencias todas ellas, guardando como datos, su id, tipo (código, organización, técnico) título, descripción, urgencia (alta, media, baja), estado (puede ser pendiente o resuelta) y solución encontrada. Mientras no se encuentre una solución para dicha incidencia, su estado será pendiente, una vez se haya encontrado una solución se añadirá al registro de incidencias y su estado pasará a ser resuelta. 
 # Registro de incidencias: 
 * **ID:** 001
 * **Autor:** Álvaro Úbeda Ruiz
+* **Tipo:** Técnico
 * **Título:** Problemas instalación vagrant
 * **Descripción:** Siguiendo los pasos de la instalación de la wiki de evidentia aparecen múltiples errores que no podemos solucionar ni nos dejan desplegar la aplicación.
 * **Estado:** Resuelta
@@ -13,6 +14,8 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 
 * **ID:** 002
 * **Autor:** Álvaro Úbeda Ruiz
+* **Tipo:** Técnico
+* **Urgencia:** Alta
 * **Título:** Problemas con la instalación de docker
 * **Descripción:** Dada la incidencia anterior, contactamos con el creador de evidentia el cual nos pasó una guía para el despliegue en docker, sin embargo, los comandos nos daban errores.
 * **Estado:** Resuelta
@@ -22,6 +25,8 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 
 * **ID:** 003
 * **Autor:** Álvaro Úbeda Ruiz
+* **Tipo:** Código
+* **Urgencia:** Alta
 * **Título:** Incidencia a la hora de implementar la gestión de finanzas
 * **Descripción:** Dada a como está desarrollada la aplicación, no hay forma de hacer que solo el coordinador de finanzas pueda acceder a aceptar estas o no.
 * **Estado:** Resuelta
@@ -32,6 +37,8 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 
 * **ID:** 004
 * **Autor:** Álvaro Úbeda Ruiz
+* **Tipo:** Organización
+* **Urgencia:** Media
 * **Título:** Varias soluciones para la gestión de finanzas
 * **Descripción:** Dado a que en las jornadas más que dinero se maneja objetos materiales (Ej: bocadillos, bolígrafos, etc.) no sabemos si es mejor implementar las finanzas como dinero, o como objetos. Hemos decidido esperar al m2 para consultarlo con el profesor, lo que supondrá un retraso en esta rama de desarrollo.
 * **Estado:** Pendiente
@@ -41,7 +48,20 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 
 * **ID:** 005
 * **Autor:** Álvaro Úbeda Ruiz
+* **Tipo:** Organización
+* **Urgencia:** Baja
 * **Título:** Retraso por gran carga lectiva
 * **Descripción:** Dado a la gran cantidad de carga lectiva que estamos teniendo todos los miembros de grupo con otras asignaturas, debido a proyectos y exámenes, no está perjudicando el tiempo disponibles para otras asignaturas, como esta, lo cual nos hace ir más lento de lo esperado.
 * **Estado:** Resuelta
 * **Solución:** Optimizar mejor el tiempo, y dejar algunas tareas para el siguiente milestone.
+
+***
+
+* **ID:** 006
+* **Autor:** Álvaro Úbeda Ruiz
+* **Tipo:** Organización
+* **Urgencia:** Alta
+* **Título:** Retraso en rama de gestión del tiempo
+* **Descripción:** La rama de gestión del tiempo no se ha podido implementar al completo para el m2 por falta de tiempo.
+* **Estado:** Resuelta
+* **Solución:** Se realizará urgentemente nada más comenzar el m3
