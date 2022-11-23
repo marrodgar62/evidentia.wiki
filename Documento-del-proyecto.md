@@ -1,12 +1,12 @@
 # Indicadores del proyecto
 | Miembros del equipo  | Horas |   Commits   |  LoC    | Tests    | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- |------------- |------------- |------------- |
-| Álvaro Úbeda Ruiz  | 15  | 7 | 973 | 0 | 5 | Gestión de finanzas | 
+| Alguien  | 15  | 7 | 973 | 0 | 5 | Gestión de finanzas | 
 | Mario Pérez Coronel | 13  | 11 | 1000| 0 | 0 | Gestión de incidencias | 
 | Francisco Reyes Madrid  | 0  | 0 | 0 | 0 | 0 | Gestión de tiempo | 
 | Carlos Garrido Rodríguez  |  0  | 0 | 0 | 0 | 0 | Gestión de finanzas | 
 | Mario Rodríguez García  | 13  | 9 | 1000 | 0 | 1 | Gestión de incidencias | 
-| Ramón Rodríguez Bejarano | 14  | 6 | 898 | 0 | 4 | Gestión de tiempo |
+| [Álvaro Úbeda Ruiz](https://github.com/alvuberui)  | 15  | 7 | 973 | 0 | 5 | Gestión de finanzas |
 
 # Integración con otros equipos
 Al tratarse de un proyecto innosoft, no nos integraremos con ningún otro grupo de proyecto, sin embargo, deberemos integrar nuestros incrementos con el código ya hecho del proyecto heredado.
