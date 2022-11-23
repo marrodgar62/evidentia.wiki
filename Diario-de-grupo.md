@@ -9,7 +9,7 @@
 * Francisco Reyes Madrid
 * Carlos Garrido Rodríguez
 * Mario Rodríguez García
-* Ramón Rodríguez Bejarano
+* [Úbeda Ruiz, Álvaro](https://github.com/alvuberui)
 
 # Resumen total de las reuniones del grupo
 * **Total de reuniones:** 5
