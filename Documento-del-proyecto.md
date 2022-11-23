@@ -1,0 +1,155 @@
+# Indicadores del proyecto
+| Miembros del equipo  | Horas |   Commits   |  LoC    | Tests    | Issues | Incremento |
+| ------------- | ------------- | ------------- | ------------- |------------- |------------- |------------- |
+| Álvaro Úbeda Ruiz  | 15  | 7 | 973 | 0 | 5 | Gestión de finanzas | 
+| Mario Pérez Coronel | 13  | 11 | 1000| 0 | 0 | Gestión de incidencias | 
+| Francisco Reyes Madrid  | 0  | 0 | 0 | 0 | 0 | Gestión de tiempo | 
+| Carlos Garrido Rodríguez  |  0  | 0 | 0 | 0 | 0 | Gestión de finanzas | 
+| Mario Rodríguez García  | 13  | 9 | 1000 | 0 | 1 | Gestión de incidencias | 
+| Ramón Rodríguez Bejarano | 14  | 6 | 898 | 0 | 4 | Gestión de tiempo |
+
+# Integración con otros equipos
+Al tratarse de un proyecto innosoft, no nos integraremos con ningún otro grupo de proyecto, sin embargo, deberemos integrar nuestros incrementos con el código ya hecho del proyecto heredado.
+
+# Resumen ejecutivo 
+Nuestro proyecto consistirá en realizar incrementos sobre la aplicación de la gestión de evidencias “evidentia” de las jornadas de innosoft. Para ello hemos formado un equipo compuesto de 6 integrantes, los cuales hemos abordado diferentes incrementos para realizar junto con el tutor, creyendo que son mejorar considerables para la aplicación y que cumplen con todos los requisitos del proyecto.
+En primer lugar, evidentia es una aplicación, cuyo objetivo tiene optimizar la gestión de incidencias de las jornadas de innosoft. Para ello, los usuarios registrados pueden crear evidencias para sus respectivos comités, los coordinadores de los diferentes comités podrás aceptar o denegar las diferentes evidencias, y en el caso de que se acepten, se computarán las diferentes horas a los estudiantes. Además de su funcionalidad principal, también cuenta con otras funcionalidades, como, por ejemplo, poder crear reuniones, con sus respectivas actas, poner anuncios sobre eventos, etc.
+Por ello, consideramos que la aplicación puede contar con aún más funcionalidades, como las siguientes: 
+
+Herramienta para la gestión de tiempos de las tareas: este incremento consiste en crear una herramienta integrada en la aplicación actual, la cual, permita a los estudiantes crear una tarea y poder cronometrarla, y una vez terminada la tarea, se sumen todos los tiempos, para posteriormente, poder crear la evidencia más fácilmente o incuso, si hubiera posibilidad, que se creará automáticamente. Para esta tarea, creemos que es conveniente que se encarguen dos integrantes del equipo, que en este caso son, Ramón Rodríguez Bejarano y Francisco Reyes Madrid.
+Herramientas para la gestión de incidencias: este incremento consiste en crear una herramienta integrada con la aplicación heredada, la cual consiste en una gestión de incidencias. Los estudiantes podrán crear incidencias, asignándole un comité de los posibles, y el coordinador de cada comité podrá gestionarlas y solucionarlas para que cambien de estado. Además, los diferentes profesores también podrán ver las diferentes incidencias, así como gestionarlas. Para este incremento, creemos que es conveniente que se asigne a dos personas, las cuales serán Mario Pérez Coronel, y Mario Rodríguez García.
+Herramientas para la gestión de incidencias: este incremento consiste en crear una herramienta integrada con la aplicación heredada, la cual consiste en una gestión de finanzas. Para ello, cualquier coordinador podrá añadir beneficios o gastos de sus diferentes comités, así como eliminarlos, indicando el motivo, la fecha, el tipo (beneficio o gasto) y la cantidad. Además, se indicará en todo el momento cuál es el fondo económico actual de las jornadas. Para este incremento, creemos que es conveniente que se asigne a dos personas, las cuales serán Álvaro Úbeda Ruiz y Carlos Garrido Rodríguez.
+
+Como se ha explicado en estos puntos anteriores, cada incremento será realizado entre dos integrantes, los cuales se podrán de acuerdo para trabajar por el bien de las tareas. Para el buen desarrollo del proyecto, todas las tareas se dividirán en unidades mínimas de trabajo, y se le asignarán a un miembro. Además, para cada incremento, se creará una rama independiente en la cual se irán subiendo todas las tareas de cada grupo y una vez estén todas se hará una rama a develop, y posteriormente de develop a main.
+
+Además, como grupo tenemos la motivación de que estas tareas sean en un futuro funcionalidades reales de la aplicación para siguientes cursos, creando una pull request al repositorio original, y siendo revisado por el creador de Evidentia y que sirva a futuros compañeros para poder automatizar aún más sus tareas en las jornadas venideras. Además, también tenemos la motivación de poder aprender un nuevo lenguaje de programación, en este caso, php, a través del framework de Laravel, lo cual nos puede ser de utilidad para nuestro futuro e incrementar nuestros conocimientos, así como también ampliar nuestros conocimientos de docker, html, css, etc. Todo esto sumando al aplicar la gestión de la configuración y cambios a un sistema heredado nos servirá para estar motivados a lal realización del proyecto.
+
+En cuanto a la realización del proyecto, todo se ha realizado como lo previsto anteriormente, todos los miembros hemos seguido las metodologías acordadas (commits, líneas de código, división de trabajos, objetivos, gestión de incidencias, gestión de reuniones, etc.). Completando así un trabajo satisfactorio.
+
+# Descripción del sistema
+Los diferentes subsistemas que nuestro equipo de trabajo va a desarrollar como incremento a la herramienta de gestión de evidencias “Evidentia” son los expuestos en el punto anterior: 
+
+* Herramienta para la gestión de incidencias.
+* Herramienta para la gestión de tiempos en las tareas.
+* Herramienta para la gestión de las finanzas.
+ 
+“Evidentia” está desarrollado en el framework para php “Laravel” que simplifica mucho el código php para este tipo de proyectos, lo que nos va a facilitar el desarrollo de los incrementos ya que el equipo no contaba con experiencia en dicho lenguaje de programación.
+![Beneficios laravel](https://kinsta.com/wp-content/uploads/2022/06/Laravel-features.png)
+
+El proyecto sigue el estilo arquitectónico Modelo-Vista-Controlador por lo que los diferentes subsistemas que el equipo de trabajo va a añadir como incremento al proyecto también contarán con dicho estilo arquitectónico.
+![Arquitectura laravel](https://www.kiwop.com/wp-content/uploads/2022/02/laravel-mvc.png) 
+
+# Visión global del proceso de darrollo
+Para organizar el proyecto el equipo de trabajo, antes de empezar con el desarrollo de los diferentes incrementos, también actuó como equipo directivo. El equipo directivo se encargó de realizar diferentes reuniones en las que se definirá cómo se organizará el desarrollo del proyecto, la planificación de las tareas, comunicación del equipo, el estándar de los mensajes de commits, los estándares de código a seguir por el equipo de trabajo,la integración continua, herramienta de conteo de horas, despliegue, etcétera. A continuación se detallaran alguno de los puntos más importantes:
+
+En cuanto a la planificación de las tareas, al estar el equipo de trabajo formado por 6 integrantes y contar con 3 incrementos a desarrollar para el proyecto de “Evidentia”, el equipo directivo decidió que a cada uno de los incrementos que se pretenden desarrollar se le asignaría una pareja de los miembros del equipo de trabajo. De esta manera, cada uno de los incrementos cuenta con los mismos miembros del equipo asignados, ya que los diferentes incrementos cuentan con una complejidad similar.
+
+Como herramienta de control de versiones el equipo hará uso de “Github” ya que el equipo ya está familiarizado con dicha herramienta. Para el desarrollo de los diferentes incrementos el equipo primero creará un fork del repositorio original del proyecto de “Evidentia” y será en dicho fork donde se realizarán los cambios. Además, para cada uno de los incrementos que se pretenden desarrollar el equipo ha creado una rama y sobre esas ramas solo se trabajarán en el incremento para la cual esté asignada. Una vez que el desarrollo de un incremento haya finalizado y haya sido probado se podrá unir con la rama principal.
+
+Para el estándar de los mensajes commits para el repositorio de “GitHub”, el equipo directivo ha definido una plantilla que todos los miembros del equipo de trabajo deben seguir cada vez que deseen añadir nuevo código al repositorio de la tarea que tenga asignado. La plantilla a seguir es la siguiente:
+" 
+* TITULO (EN MAYUSCULAS)
+ Debe estar escrito en ingles, debe ser breve y conciso.
+
+* DESCRIPCION
+ Debe estar escrito en ingles y debe empezar por:
+  * FIX: si es un commit para arreglar algun fallo.
+  * END: si es un commit con el codigo terminado.
+  * WIP: (work in progress) si es un commit con codigo por acabar.
+
+* EJEMPLO DE COMMIT
+ INCIDENCE LIST DONE
+ WIP: The list of incidents is done. "
+
+De este modo quedará de forma clara para todos los miembros del equipo de trabajo el motivo del commit y el código que se ha añadido al repositorio, así como si se debe a arreglar un fallo del proyecto (FIX), si se ha terminado con la tarea que tenía asignada dicho miembro del equipo de trabajo (END), o si todavía sigue trabajando en dicha tarea (WIP). Además la plantilla también cuenta con un ejemplo al final de la misma. 
+
+Para la comunicación entre los diferentes equipos y miembros de los mismos se decidió usar la plataforma “Discord” para las reuniones no presenciales y “Whatsapp” para dudas sobre fechas de reuniones o recordatorios. En la plataforma de “Discord” el equipo ha creado un servidor en el que se encuentran dos canales: 
+* Canal para reuniones: en este canal se realizan las reuniones de planificación, incidencias, de seguimiento, etcétera que no puedan realizarse de forma presencial.
+* Canal para documentos: canal en el que se encontraran todos los documentos relacionados con el proyecto o links a diferente documentación que nos sea útil para el desarrollo de los diferentes incrementos.
+
+Para la integración continua del proyecto, se ha decidido usar “GitHub Actions” ya que es una herramienta que automatiza, personaliza y ejecuta los flujos de trabajo del desarrollo directamente en el repositorio del equipo de trabajo. Además “Evidentia” ya cuenta con un archivo de integración continua lista para funcionar y dicha herramienta es la que nos recomienda en la Wiki del repositorio del proyecto, además de que se nos explica como hacerlo.
+
+# Entorno de desarrollo 
+El entorno de desarrollo utilizado por todos los miembros del equipo ha sido la instalación en Docker. Todos los miembros del equipo han realizado la instalación en el sistema operativo Windows excepto Mario Perez Coronel el cual ha realizado la instalación en Ubuntu. Para ello se ha utilizado Docker Desktop en su versión 4.13.0. Para la instalación, seguimos los pasos expuestos en la wiki del proyecto evidentia. Tras hacer estos pasos no nos llegó a funcionar. Un miembro del equipo, Ramón Rodríguez Bejarano se puso en contacto por correo electrónico con David Romero, creador de Evidentia. Tras su respuesta, David Romero nos envió una serie de pasos a seguir para la instalación tanto en Windows como en Ubuntu.
+
+1º Instalación de Docker Desktop.
+
+2º Tras la instalación de Docker Desktop al iniciarlo nos daba error. Para solucionar este error había que instalar Windows Subsystem for Linux Update, esto permite ejecutar programas nativos Linux directamente desde la línea de comandos de Windows. Para ello nos descargamos un archivo ejecutable y tras la instalación se reinició Windows. Una vez hecho este paso al volver a abrir Docker Desktop ya no daba este error y se pudo seguir con la ejecución de los comandos aportados por David Romero.
+
+3º Hay que ejecutar estos comandos: 
+git submodule update --init --recursive
+COPY .env.laradock laradock\.env
+COPY createdb.sql laradock\mysql\docker-entrypoint-initdb.d\createdb.sql
+cd laradock
+docker-compose up -d nginx mysql phpmyadmin redis workspace
+
+Tras la realización de este comando, en Docker Desktop debería de aparecer los siguientes contenedores: 
+	- nginx-1
+	- php-fpm-1
+	- workspace-1
+	- phpmyadmin-1
+	- docker-in-docker-1
+	- mysql-1
+	- redis-1
+
+Una vez comprobado esto se procedería a aplicar los demás comandos.
+
+docker exec laradock-php-fpm-1 chown -R www-data:www-data /var/www/storage
+docker exec laradock-workspace-1 rm -f composer.lock
+docker exec laradock-workspace-1 composer install
+docker exec laradock-workspace-1 npm install
+docker exec laradock-workspace-1 php artisan evidentia:start docker
+docker exec laradock-workspace-1 php artisan evidentia:instance
+docker exec laradock-workspace-1 php artisan key:generate
+docker exec laradock-workspace-1 php artisan config:cache
+
+David Romero también nos proporcionó los comandos para desplegarlo en Ubuntu. Los comandos son similares. Los únicos comandos que cambian son:
+cp .env.laradock laradock/.env
+cp createdb.sql laradock/mysql/docker-entrypoint-initdb.d/createdb.sql
+Ambos cambian debido a la forma de ejecutar el comando copy en Ubuntu.
+
+Una vez realizados estos comandos a un miembro del equipo, Mario Rodríguez García le daba error de base de datos. El problema era que tenía el puerto de mysql abierto y la ejecución de estos comandos los realizó con el contenedor de mysql en Docker Desktop cerrado. La solución a este problema fue cerrar la tarea que ocupaba el puerto, arrancar de nuevo el contenedor mysql-1 y realizar los pasos de docker exec laradock-workspace-1 rm -f composer.lock hasta el último comando. Tras esto todo funcionó esta vez correctamente. Otro miembro del equipo Carlos Garrido Rodríguez le daba error al ejecutar el comando docker-compose up -d nginx mysql phpmyadmin redis workspace. Este problema lo solucionó volviendo a instalar de nuevo Docker Desktop. Una vez realizado esta serie de comandos en la consola del sistema, habría que abrir una pestaña de internet y poner en la url localhost, una vez hecho esto debería de aparecer la pantalla inicial de inicio de sesión de Evidentia. 
+Para la hora de crear código, para crear una tabla nueva en la base de datos se debe de volver a instanciar la base de datos, para ello hay que aplicar los siguientes comandos en una terminal dentro de la carpeta de evidentia:
+cd laradock
+docker exec -it laradock-workspace-1 bash
+Tras estos dos comandos la terminal tendrá otra entrada de comandos diferentes, es ahí donde deberemos aplicar los siguientes comandos.
+php artisan evidentia:reload docker
+php artisan key:generate
+php artisan config:cache
+
+Para comprobar que se ha generado la tabla creada se puede comprobar a través de internet, teniendo los contenedores de Docker Desktop ejecutándose de la siguiente forma. En la url del navegador se escribe localhost:8081.
+Una vez cargada la página aparecerá un formulario de inicio de sesión de phpMyAdmin.
+En el campo Servidor deberemos poner mysql.
+En el campo Usuario deberemos poner evidentia.
+En el campo Contraseña deberemos poner secret.
+
+# Ejercicio de propuesta de cambio
+Los cambios propuestos son 3 en total. A continuación vamos a describir cada uno de ellos:
+
+* Gestión de finanzas:
+
+Para la gestión de finanzas se propone crear un apartado donde se reúnan tanto los gastos como los beneficios. Para ello, cada coordinador podrá crear una finanza, elegirá si es un beneficio o un gasto y también deberá de elegir al comité que lo asocia. Una vez creado, finanzas deberá de aceptarlo. 
+
+Una vez aceptado, habrá un apartado donde se mostrarán todas las finanzas aceptadas, y la suma de todas ellas, para poder visualizar si hay beneficios o gastos.
+
+* Gestión de tiempo:
+
+Para la gestión de tiempo se propone crear un apartado de tareas. Estas     tareas estarán asociadas al usuario que la crea, y cada usuario podrá ver sólo las suyas. Dentro de cada tarea, se podrán crear contadores, y una vez finalicen todos los contadores, se mostrará la suma del tiempo total en dicha tarea.
+
+Así, cada usuario podrá crear diferentes tareas para repartirse todo el trabajo, y dentro de cada tarea podrá crear diferentes contadores para los diferentes momentos en los que se ponga a trabajar. Solamente tendrá que ver la suma total de tiempo para luego ponerla en la evidencia que el usuario vaya a crear
+
+* Gestión de incidencias:
+
+Para la gestión de incidencias se propone crear un apartado de incidencias donde se puedan mostrar todos los problemas que puedan surgir. Cada incidencia tendrá asociado un comité, y estas incidencias serán mostradas para el coordinador y el profesor.
+
+Una vez se hayan gestionado estas incidencias se podrá cambiar su estado para que se cierren
+
+
+Para el despliegue del proyecto vamos a utilizar una herramienta desarrollada exclusivamente para el proyecto “Evidentia Deploy”. Una plataforma de despliegue similar a “Heroku” que nos permite que, a partir de la url del proyecto en “GitHub”, la plataforma se encargue de desplegarlo sin necesidad de configuración para parte del equipo de trabajo. Esto nos ayuda y nos facilita el proceso de despliegue y por eso ha sido la elegida para realizar el despliegue del proyecto una vez finalizado.
+
+# Conclusiones y trabajo futuro
+Como conclusión, creemos que hemos realizado un trabajo que puede llegar a ser muy beneficioso para futuros usos de la aplicación Evidentia. Hemos implementado módulos muy útiles como la gestión de finanzas ya que este año ha sido complicado gestionar todo el tema de patrocinios y demás. Por otro lado, el temporizador y la gestión de incidencias sirven para realizar un seguimiento más concreto y exacto del trabajo diario de cada persona. El temporizador puede ayudar a que no haya tanto intento de mentira en las horas, pues las horas de trabajo se quedan registradas. La gestión de incidencias en cambio ayuda a solucionar problemas internos de un comité sin necesidad de acudir a la figura del profesor y de los presidentes.
+
+Como trabajo futuro, dejamos abierta la puerta a posibles mejoras que se nos vayan ocurriendo sobre los módulos ya implementados y a la vez abiertos a futuras propuestas de nuevos módulos a implementar
+
+
