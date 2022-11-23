@@ -65,3 +65,56 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Descripción:** La rama de gestión del tiempo no se ha podido implementar al completo para el m2 por falta de tiempo.
 * **Estado:** Resuelta
 * **Solución:** Se realizará urgentemente nada más comenzar el m3
+
+***
+
+* **ID:** 007
+* **Autor:** Mario Rodríguez García
+* **Tipo:** Técnico
+* **Urgencia:** Alta
+* **Título:** Problemas con Vagrant a la hora de ejecutar la aplicación.
+* **Descripción:** A la hora de visualizar un cambio realizado en el código, Vagrant tardaba bastante en ejecutarse.
+* **Estado:** Resuelta
+* **Solución:** Decidimos utilizar otro entorno, en este caso docker.
+
+***
+
+* **ID:** 008
+* **Autor:** Mario Rodríguez García
+* **Tipo:** Técnico
+* **Urgencia:** Alta
+* **Título:** Problemas con la instalación de docker
+* **Descripción:** Dado el problema con Vagrant, contactamos con el creador de evidentia el cual nos pasó una guía para el despliegue en docker, sin embargo, los comandos nos daban errores.
+* **Estado:** Resuelta
+* **Solución:** Tras la investigación de docker y los comandos, nos dimos cuenta de que los nombres de los contenedores habían cambiado y los comandos estaban desactualizados.
+
+***
+
+* **ID:** 009
+* **Autor:** Mario Rodríguez García
+* **Tipo:** Técnico
+* **Urgencia:** Alta
+* **Título:** Problema con el portátil.
+* **Descripción:** A la hora de empezar a trabajar con el portátil iba bastante lento.
+* **Estado:** Resuelta
+* **Solución:** Decidí utilizar el ordenador de sobremesa donde funciona mucho mejor.
+
+* **ID:** 010
+* **Autor:** Mario Rodríguez García
+* **Tipo:** Código
+* **Urgencia:** Media
+* **Título:** Problema con el listMine de incidencias
+* **Descripción:** Revisando las nuevas funcionalidades nos dimos cuenta de que el middleware listMineIncidence no funcionaba, ya que cualquiera podía ver todas las incidencias.
+* **Estado:** Resuelta
+* **Solución:** El controlador estaba mal hecho porque hacía un ”getAll” en vez de una Query con el usuario.
+
+***
+
+* **ID:** 011
+* **Autor:** Mario Rodríguez García
+* **Tipo:** Código
+* **Urgencia:** Media
+* **Título:** Problema con los export de las incidencias abiertas.
+* **Descripción:** A la hora de realizar los export de las incidencias que estaban abiertas daba problema de que al exportarlo salía la tabla vacía.
+* **Estado:** Resuelta
+* **Solución:** Se estaba intentando exportar las incidencias cerradas. Se modificó para que se exportaran las abiertas en el CoordinatorIncidenceExport.
