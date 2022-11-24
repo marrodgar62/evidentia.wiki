@@ -6,7 +6,7 @@
 | Francisco Reyes Madrid  | 6  | 1 | 100 | 0 | 0 | Gestión de tiempo | 
 | Carlos Garrido Rodríguez  |  11  | 8 | 489 | 0 | 0 | Gestión de finanzas | 
 | Mario Rodríguez García  | 13  | 10 | 704| 0 | 1 | Gestión de incidencias | 
-| [Álvaro Úbeda Ruiz](https://github.com/alvuberui)  | 15  | 7 | 973 | 0 | 5 | Gestión de finanzas |
+| [Úbeda Ruiz, Álvaro](https://github.com/alvuberui)  | 35 | 18 | 814 | 0 | 1 | Gestión de finanzas |
 
 # Integración con otros equipos
 Al tratarse de un proyecto innosoft, no nos integraremos con ningún otro grupo de proyecto, sin embargo, deberemos integrar nuestros incrementos con el código ya hecho del proyecto heredado.
