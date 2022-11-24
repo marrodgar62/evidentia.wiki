@@ -180,4 +180,17 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 
 ***
 
+***
+
+* **ID:** 017
+* **Autor:** Ramón Rodríguez Bejarano
+* **Tipo:** Código
+* **Urgencia:** Media
+* **Título:** Problemas con listado de tareas para asociar a un contador.
+* **Descripción:** En el listado de tareas para asociar a un contador cuando se va a crear, salía en blanco sin nombre.
+* **Estado:** Resuelta
+* **Solución:** Tras comprobar de manera repetida el código, el fallo se encontraba en la llamada a la propiedad de la tarea, que no era correcto. Por ello, no se mostraban los nombres correspondientes a las tareas.
+
+***
+
 
