@@ -8,6 +8,7 @@
 * Mario Pérez Coronel
 * Francisco Reyes Madrid
 * Carlos Garrido Rodríguez
+* [Reyes Madrid, Francisco](https://github.com/pacoreyes01)
 * [Rodríguez García, Mario](https://github.com/marrodgar62)
 * [Úbeda Ruiz, Álvaro](https://github.com/alvuberui)
 
