@@ -133,3 +133,36 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Solución:** Tras buscar por internet e intentar diversas soluciones, probé lo más simple. Desinstalé todo y volví a instalar
 
 ***
+
+# Registro de incidencias: 
+* **ID:** 013
+* **Autor:** Ramón Rodríguez Bejarano
+* **Tipo:** Técnico
+* **Título:** Problemas instalación vagrant
+* **Descripción:** Siguiendo los pasos de la instalación de la wiki de evidentia aparecen múltiples errores que no podemos solucionar ni nos dejan desplegar la aplicación.
+* **Estado:** Resuelta
+* **Solución:** Tras horas y días de investigación entre todos juntos a través de internet, hemos encontrado la solución para arreglar los fallos inesperados. Los errores se debían a comandos incorrectos en la wiki del proyecto.
+
+***
+
+* **ID:** 014
+* **Autor:** Ramón Rodríguez Bejarano
+* **Tipo:** Técnico
+* **Urgencia:** Alta
+* **Título:** Problemas con la instalación de docker
+* **Descripción:** Dada la incidencia anterior, contactamos con el creador de evidentia el cual nos pasó una guía para el despliegue en docker, sin embargo, los comandos nos daban errores.
+* **Estado:** Resuelta
+* **Solución:** Tras la investigación de docker y los comandos, nos dimos cuenta de que los nombres de los contenedores habían cambiado y los comandos estaban desactualizados.
+
+***
+
+* **ID:** 015
+* **Autor:** Ramón Rodríguez Bejarano
+* **Tipo:** Técnico
+* **Urgencia:** Media
+* **Título:** Problemas con listado propio de tareas.
+* **Descripción:** Tras comprobar el código, encontré un fallo en middleware, que no hacía que no funcionara bien. Esto provocaba que un usuario pudiera ver todas las tareas creadas, tanto las suyas como las de los demás.
+* **Estado:** Resuelta
+* **Solución:** Tras la investigación en código ya realizado en evidentia, encontré el fallo. Así pues, se solucionó el problema.
+
+***
