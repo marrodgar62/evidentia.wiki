@@ -158,7 +158,7 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 
 * **ID:** 015
 * **Autor:** Ramón Rodríguez Bejarano
-* **Tipo:** Técnico
+* **Tipo:** Código
 * **Urgencia:** Media
 * **Título:** Problemas con listado propio de tareas.
 * **Descripción:** Tras comprobar el código, encontré un fallo en middleware, que no hacía que no funcionara bien. Esto provocaba que un usuario pudiera ver todas las tareas creadas, tanto las suyas como las de los demás.
@@ -166,3 +166,18 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Solución:** Tras la investigación en código ya realizado en evidentia, encontré el fallo. Así pues, se solucionó el problema.
 
 ***
+
+***
+
+* **ID:** 016
+* **Autor:** Ramón Rodríguez Bejarano
+* **Tipo:** Código
+* **Urgencia:** Media
+* **Título:** Problemas con medida de tiempo.
+* **Descripción:** Utilizando una función de carbon, devolvía la diferencia de tiempo en segundos, por lo que no era correcto.
+* **Estado:** Resuelta
+* **Solución:** Tras analizar el problema, se siguió utilizando esta medida de tiempo ya que es mas precisa, pero para representarla se transforma a horas.
+
+***
+
+
