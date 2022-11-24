@@ -121,6 +121,8 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Estado:** Resuelta
 * **Solución:** Se estaba intentando exportar las incidencias cerradas. Se modificó para que se exportaran las abiertas en el CoordinatorIncidenceExport.
 
+***
+
 * **ID:** 012
 * **Autor:** Francisco Reyes Madrid
 * **Tipo:** Técnico
@@ -129,3 +131,5 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Descripción:** Al instalar Docker, tardaba algo de tiempo en arrancar el programa. Después de varios días e intentar arrancarlo de nuevo, se lleva horas iniciando la aplicación
 * **Estado:** Resuelta
 * **Solución:** Tras buscar por internet e intentar diversas soluciones, probé lo más simple. Desinstalé todo y volví a instalar
+
+***
