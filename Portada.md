@@ -14,6 +14,6 @@
 | [Úbeda Ruiz, Álvaro](https://github.com/alvuberui) | X  | 
 
 # Enlaces de interés
-* [Aplicación desplegada](https://34.175.215.47)
+* [Aplicación desplegada](http://34.175.215.47/21/login)
 * [Repositorio original](https://github.com/drorganvidez/evidentia)
 
