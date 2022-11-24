@@ -4,7 +4,7 @@
 | Alguien  | 15  | 7 | 973 | 0 | 5 | Gestión de finanzas | 
 | Mario Pérez Coronel | 13  | 11 | 1000| 0 | 0 | Gestión de incidencias | 
 | Francisco Reyes Madrid  | 6  | 1 | 100 | 0 | 0 | Gestión de tiempo | 
-| Carlos Garrido Rodríguez  |  14  | 8 | 489 | 0 | 0 | Gestión de finanzas | 
+| Carlos Garrido Rodríguez  |  11  | 8 | 489 | 0 | 0 | Gestión de finanzas | 
 | Mario Rodríguez García  | 13  | 9 | 1000 | 0 | 1 | Gestión de incidencias | 
 | [Álvaro Úbeda Ruiz](https://github.com/alvuberui)  | 15  | 7 | 973 | 0 | 5 | Gestión de finanzas |
 
