@@ -5,7 +5,7 @@
 | Mario Pérez Coronel | 13  | 9 | 1003| 0 | 0 | Gestión de incidencias | 
 | Francisco Reyes Madrid  | 6  | 1 | 100 | 0 | 0 | Gestión de tiempo | 
 | [Rodríguez Bejarano, Ramón](https://github.com/ramoonrb)  |  36  | 6 | 918 | 0 | 1 | Gestión de tiempo | 
-| Mario Rodríguez García  | 13  | 10 | 704| 0 | 1 | Gestión de incidencias | 
+| [Rodríguez García, Mario](https://github.com/marrodgar62)  | 34  | 10 | 704| 0 | 1 | Gestión de incidencias | 
 | [Úbeda Ruiz, Álvaro](https://github.com/alvuberui)  | 35 | 18 | 814 | 0 | 1 | Gestión de finanzas |
 
 # Integración con otros equipos
