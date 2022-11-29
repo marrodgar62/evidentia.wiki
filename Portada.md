@@ -10,7 +10,7 @@
 | Pérez Coronel, Mario | X  | 
 | Reyes Madrid, Francisco  | X  | 
 | Rodríguez Bejarano, Ramón  |  X  | 
-| García Rodríguez, Mario  | X  | 
+| [Rodríguez García, Mario](https://github.com/marrodgar62)  | X  | 
 | [Úbeda Ruiz, Álvaro](https://github.com/alvuberui) | X  | 
 
 # Enlaces de interés
