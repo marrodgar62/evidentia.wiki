@@ -134,7 +134,6 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 
 ***
 
-# Registro de incidencias: 
 * **ID:** 013
 * **Autor:** Ramón Rodríguez Bejarano
 * **Tipo:** Técnico
@@ -192,5 +191,23 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Solución:** Tras comprobar de manera repetida el código, el fallo se encontraba en la llamada a la propiedad de la tarea, que no era correcto. Por ello, no se mostraban los nombres correspondientes a las tareas.
 
 ***
+* **ID:** 018
+* **Autor:** Francisco Reyes Madrid
+* **Tipo:** Técnico
+* **Urgencia:** Alta
+* **Título:** Problemas con Docker
+* **Descripción:** Me desaparecieron todos los contenedores de forma inesperada
+* **Estado:** Resuelta
+* **Solución:** Desinstalé todo y volví a instalar
+
+***
+* **ID:** 019
+* **Autor:** Francisco Reyes Madrid
+* **Tipo:** Técnico
+* **Urgencia:** Media
+* **Título:** Problemas con Edit Tarea
+* **Descripción:** Al intentar editar tarea, no me coge los datos del formulario
+* **Estado:** Pendiente
+* **Solución:** 
 
 
