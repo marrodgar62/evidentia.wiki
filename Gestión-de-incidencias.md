@@ -220,4 +220,14 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Solución:** Finalmente hemos instalado Selenium con python en cada uno de nuestros ordenadores, e implementar las pruebas así. Como inconveniente queda, que quien quiera ejecutarlo necesita tener instalado selenium en su ordenador, ya que el proyecto Evidentia no lo tiene como dependencias.
 
 
+***
+* **ID:** 021
+* **Autor:** Mario Pérez Coronel
+* **Tipo:** Técnico
+* **Urgencia:** Medio
+* **Título:** Deploy
+* **Descripción:** En un primer momento se iba a utilizar “Evidentia Deploy” pero no ha sido posible.
+* **Estado:** Resuelta
+* **Solución:** Finalmente hemos utilizado una versión de prueba de Google Cloud. Se ha creado una maquina virtual y se ha desplegado de forma manual en esta utilizando la rama main con docker.
+
 
