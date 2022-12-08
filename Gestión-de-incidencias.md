@@ -4,6 +4,7 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **ID:** 001
 * **Autor:** Álvaro Úbeda Ruiz
 * **Tipo:** Técnico
+* **Urgencia:** Alta
 * **Título:** Problemas instalación vagrant
 * **Descripción:** Siguiendo los pasos de la instalación de la wiki de evidentia aparecen múltiples errores que no podemos solucionar ni nos dejan desplegar la aplicación.
 * **Estado:** Resuelta
@@ -41,8 +42,8 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Urgencia:** Media
 * **Título:** Varias soluciones para la gestión de finanzas
 * **Descripción:** Dado a que en las jornadas más que dinero se maneja objetos materiales (Ej: bocadillos, bolígrafos, etc.) no sabemos si es mejor implementar las finanzas como dinero, o como objetos. Hemos decidido esperar al m2 para consultarlo con el profesor, lo que supondrá un retraso en esta rama de desarrollo.
-* **Estado:** Pendiente
-* **Solución:** 
+* **Estado:** Resuelta
+* **Solución:** Una vez debatido con el tutor, hemos llegado a la conclusión de que es mejor hacerlo con dinero, ya que de cara a jornadas futuras, se manejará dinero.
 
 ***
 
@@ -179,8 +180,6 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 
 ***
 
-***
-
 * **ID:** 017
 * **Autor:** Ramón Rodríguez Bejarano
 * **Tipo:** Código
@@ -209,5 +208,16 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Descripción:** Al intentar editar tarea, no me coge los datos del formulario
 * **Estado:** Pendiente
 * **Solución:** 
+
+***
+* **ID:** 020
+* **Autor:** Álvaro Úbeda Ruiz
+* **Tipo:** Técnico
+* **Urgencia:** Técnico
+* **Título:** Implementación de tests
+* **Descripción:** El proyecto de Evidentia no tiene soporte para tests de vistas, por lo que no tenemos claro como implementar de vistas.
+* **Estado:** Resuelta
+* **Solución:** Finalmente hemos instalado Selenium con python en cada uno de nuestros ordenadores, e implementar las pruebas así. Como inconveniente queda, que quien quiera ejecutarlo necesita tener instalado selenium en su ordenador, ya que el proyecto Evidentia no lo tiene como dependencias.
+
 
 
