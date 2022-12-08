@@ -29,8 +29,8 @@ Por otro lado también hemos realizado una gran integración continua, obteniend
 * Ejecución de tests automáticamente: cada vez que se realiza un push o pull request a la rama main o rama develop, se ejecutan todos los tests.
 * Entrega continua (o despliegue continuo): cada vez que se realiza un push o pull request  a la rama main o rama develop se lanza una imagen docker a docker hub.
 
-En cuanto a test contamos tanto con pruebas unitarias y de API, como de pruebas de interfaz realizadas con Selenium en Python.
-Además, hemos conseguido desplegar la aplicación tanto en Vagrant, como en Docker, como en Google a través del siguiente enlace: www.enlace.com.
+En cuanto a test contamos tanto con pruebas unitarias y de API, como de pruebas de interfaz realizadas con Selenium en Python y unittest.
+Además, hemos conseguido desplegar la aplicación tanto en Vagrant, como en Docker, como en Google a través del siguiente enlace: [www.enlace.com](http://34.175.179.213/).
 
 En los siguientes apartados se dará más información sobre todo lo comentado anteriormente.
 
