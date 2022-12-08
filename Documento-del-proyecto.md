@@ -48,7 +48,7 @@ Los diferentes subsistemas que nuestro equipo de trabajo va a desarrollar como i
 El proyecto sigue el estilo arquitectónico Modelo-Vista-Controlador por lo que los diferentes subsistemas que el equipo de trabajo va a añadir como incremento al proyecto también contarán con dicho estilo arquitectónico.
 ![Arquitectura laravel](https://www.kiwop.com/wp-content/uploads/2022/02/laravel-mvc.png) 
 
-# Visión global del proceso de darrollo
+# Visión global del proceso de desarrollo
 Para organizar el proyecto el equipo de trabajo, antes de empezar con el desarrollo de los diferentes incrementos, también actuó como equipo directivo. El equipo directivo se encargó de realizar diferentes reuniones en las que se definirá cómo se organizará el desarrollo del proyecto, la planificación de las tareas, comunicación del equipo, el estándar de los mensajes de commits, los estándares de código a seguir por el equipo de trabajo,la integración continua, herramienta de conteo de horas, despliegue, etcétera. A continuación se detallaran alguno de los puntos más importantes:
 
 En cuanto a la planificación de las tareas, al estar el equipo de trabajo formado por 6 integrantes y contar con 3 incrementos a desarrollar para el proyecto de “Evidentia”, el equipo directivo decidió que a cada uno de los incrementos que se pretenden desarrollar se le asignaría una pareja de los miembros del equipo de trabajo. De esta manera, cada uno de los incrementos cuenta con los mismos miembros del equipo asignados, ya que los diferentes incrementos cuentan con una complejidad similar.
@@ -154,7 +154,11 @@ Para la gestión de incidencias se propone crear un apartado de incidencias dond
 Una vez se hayan gestionado estas incidencias se podrá cambiar su estado para que se cierren
 
 
-Para el despliegue del proyecto vamos a utilizar una herramienta desarrollada exclusivamente para el proyecto “Evidentia Deploy”. Una plataforma de despliegue similar a “Heroku” que nos permite que, a partir de la url del proyecto en “GitHub”, la plataforma se encargue de desplegarlo sin necesidad de configuración para parte del equipo de trabajo. Esto nos ayuda y nos facilita el proceso de despliegue y por eso ha sido la elegida para realizar el despliegue del proyecto una vez finalizado.
+Para el despliegue del proyecto se intentó una herramienta desarrollada exclusivamente para el proyecto “Evidentia Deploy”. Una plataforma de despliegue similar a “Heroku” que nos permite que, a partir de la url del proyecto en “GitHub”, la plataforma se encargue de desplegarlo sin necesidad de configuración para parte del equipo de trabajo. Esto nos ayuda y nos facilita el proceso de despliegue y por eso ha sido la elegida para realizar el despliegue del proyecto una vez finalizado. Pero se ha utilizado una maquina virutal de google console que asi nos proporciona de forma simeple una versión desplegada con las funcionalidades añadidas. Se ha desplegado la rama main del proyecto de forma manual utilizando docker compose al igual que en el desarrollo.
+
+En cuanto a los test de vistas dado que no se proveen de ningun entorno para ello en evidentia se ha utilizado Python, Selenium y unitest. Para estas dependencias se creara un requeriments.txt que tendra las dependencias necesarias para el apartado de test por parte de Python.
+
+
 
 # Conclusiones y trabajo futuro
 Como conclusión, creemos que hemos realizado un trabajo que puede llegar a ser muy beneficioso para futuros usos de la aplicación Evidentia. Hemos implementado módulos muy útiles como la gestión de finanzas ya que este año ha sido complicado gestionar todo el tema de patrocinios y demás. Por otro lado, el temporizador y la gestión de incidencias sirven para realizar un seguimiento más concreto y exacto del trabajo diario de cada persona. El temporizador puede ayudar a que no haya tanto intento de mentira en las horas, pues las horas de trabajo se quedan registradas. La gestión de incidencias en cambio ayuda a solucionar problemas internos de un comité sin necesidad de acudir a la figura del profesor y de los presidentes.
