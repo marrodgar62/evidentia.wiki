@@ -13,11 +13,11 @@
 * [Úbeda Ruiz, Álvaro](https://github.com/alvuberui)
 
 # Resumen total de las reuniones del grupo
-* **Total de reuniones:** 5
-* **Total de reuniones presenciales:** 1
-* **Total de reuniones virtuales:** 3
-* **Tiempo total empleado en reuniones presenciales:** 25 minutos
-* **Tiempo total empleado en reuniones virtuales:** 6 horas
+* **Total de reuniones:** 6
+* **Total de reuniones presenciales:** 2
+* **Total de reuniones virtuales:** 4
+* **Tiempo total empleado en reuniones presenciales:** 50 minutos
+* **Tiempo total empleado en reuniones virtuales:** 7 horas
 
 # Acta de acuerdos de las reuniones en las que tomaron decisiones importantes
 * Acta 2022-01:
@@ -35,5 +35,9 @@
   * Acuerdo 2022-05-01: acuerdo para decidir donde desplegar la aplicación.
   * Acuerdo 2022-05-02: problemas detectado en el m2.
   * Acuerdo 2023-05-03: mejoras para el m3.
+* Acta 2022-06:
+  * Acuerdo 2022-06-01: acuerdo para decidir que integración continua realizar.
+  * Acuerdo 2022-06-02: acuerdo para decidir como implementar los tests.
+
 
 
