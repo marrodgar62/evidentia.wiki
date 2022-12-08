@@ -28,6 +28,7 @@ En cuanto a la realización del proyecto, todo se ha realizado como lo previsto 
 Por otro lado también hemos realizado una gran integración continua, obteniendo un workflow con los siguientes jobs:
 * Ejecución de tests automáticamente: cada vez que se realiza un push o pull request a la rama main o rama develop, se ejecutan todos los tests.
 * Entrega continua (o despliegue continuo): cada vez que se realiza un push o pull request  a la rama main o rama develop se lanza una imagen docker a docker hub.
+
 En cuanto a test contamos tanto con pruebas unitarias y de API, como de pruebas de interfaz realizadas con Selenium en Python.
 Además, hemos conseguido desplegar la aplicación tanto en Vagrant, como en Docker, como en Google a través del siguiente enlace: www.enlace.com.
 
