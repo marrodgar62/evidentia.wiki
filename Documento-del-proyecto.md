@@ -132,6 +132,8 @@ En el campo Servidor deberemos poner mysql.
 En el campo Usuario deberemos poner evidentia.
 En el campo Contraseña deberemos poner secret.
 
+Para las pruebas de phpUnit hemos utilizado lo que ya está instalado en el mismo proyecto de evidentia. Aun asi para python no habia ningun estandar par esto por lo que lo hemos creado nostros. Se ha creado un script que se ha añadido al que ya estaba creado de test.sh. Este instalará automáticamente todas las dependencias necesarias de los test de vistas. Estos se encuentra en una carpeta específica y su scripts o tests tendran que terminar en *_test.py.
+
 # Ejercicio de propuesta de cambio
 Los cambios propuestos son 3 en total. A continuación vamos a describir cada uno de ellos:
 
