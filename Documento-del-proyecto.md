@@ -158,7 +158,7 @@ Una vez se hayan gestionado estas incidencias se podrá cambiar su estado para q
 
 Para el despliegue del proyecto se intentó una herramienta desarrollada exclusivamente para el proyecto “Evidentia Deploy”. Una plataforma de despliegue similar a “Heroku” que nos permite que, a partir de la url del proyecto en “GitHub”, la plataforma se encargue de desplegarlo sin necesidad de configuración para parte del equipo de trabajo. Esto nos ayuda y nos facilita el proceso de despliegue y por eso ha sido la elegida para realizar el despliegue del proyecto una vez finalizado. Pero se ha utilizado una maquina virutal de google console que asi nos proporciona de forma simeple una versión desplegada con las funcionalidades añadidas. Se ha desplegado la rama main del proyecto de forma manual utilizando docker compose al igual que en el desarrollo.
 
-En cuanto a los test de vistas dado que no se proveen de ningun entorno para ello en evidentia se ha utilizado Python, Selenium y unitest. Para estas dependencias se creara un requeriments.txt que tendra las dependencias necesarias para el apartado de test por parte de Python.
+En cuanto a los test de vistas dado que no se proveen de ningun entorno para ello en evidentia se ha utilizado Python, Selenium y unitest. Para estos test se creará un script propio para su ejecución automatica que tendra las dependencias necesarias para el apartado de test por parte de Python.
 
 
 
