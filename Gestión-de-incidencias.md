@@ -231,3 +231,12 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Solución:** Finalmente hemos utilizado una versión de prueba de Google Cloud. Se ha creado una maquina virtual y se ha desplegado de forma manual en esta utilizando la rama main con docker.
 
 
+***
+* **ID:** 021
+* **Autor:** Mario Pérez Coronel
+* **Tipo:** Técnico
+* **Urgencia:** Alta
+* **Título:** Automatización de test y un llevar estandar.
+* **Descripción:** Hemos tenido que instalar cada uno selenium por lo que no es nada automatico y ninguno lleva exactamente el mismo estanadar al hacer los test de vista. Esto provoca que cada uno lo ejecute de una manera y cada uno utilice dependias diferentes.
+* **Estado:** Resuelta
+* **Solución:** Se ha creado un script que a su vez se ha añadido en test.sh. Este descarga las dependencias en un entorno virtual temporal y ejecuta los test propios. Estos estan en la carpeta específica de los test de vista y cada archivo deber terminar en "*_test.py".
