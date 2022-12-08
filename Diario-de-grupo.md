@@ -6,7 +6,6 @@
 # Miembros del grupo
 * Álvaro Úbeda Ruiz
 * [Pérez Coronel, Mario](https://github.com/marpercor8)
-* Francisco Reyes Madrid
 * Carlos Garrido Rodríguez
 * [Reyes Madrid, Francisco](https://github.com/pacoreyes01)
 * [Rodríguez García, Mario](https://github.com/marrodgar62)
