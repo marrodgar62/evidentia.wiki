@@ -24,7 +24,15 @@ Como se ha explicado en estos puntos anteriores, cada incremento será realizado
 
 Además, como grupo tenemos la motivación de que estas tareas sean en un futuro funcionalidades reales de la aplicación para siguientes cursos, creando una pull request al repositorio original, y siendo revisado por el creador de Evidentia y que sirva a futuros compañeros para poder automatizar aún más sus tareas en las jornadas venideras. Además, también tenemos la motivación de poder aprender un nuevo lenguaje de programación, en este caso, php, a través del framework de Laravel, lo cual nos puede ser de utilidad para nuestro futuro e incrementar nuestros conocimientos, así como también ampliar nuestros conocimientos de docker, html, css, etc. Todo esto sumando al aplicar la gestión de la configuración y cambios a un sistema heredado nos servirá para estar motivados a lal realización del proyecto.
 
-En cuanto a la realización del proyecto, todo se ha realizado como lo previsto anteriormente, todos los miembros hemos seguido las metodologías acordadas (commits, líneas de código, división de trabajos, objetivos, gestión de incidencias, gestión de reuniones, etc.). Completando así un trabajo satisfactorio.
+En cuanto a la realización del proyecto, todo se ha realizado como lo previsto anteriormente, todos los miembros hemos seguido las metodologías acordadas (commits, líneas de código, división de trabajos, objetivos, gestión de incidencias, gestión de reuniones, etc.). Completando así un trabajo satisfactorio. 
+Por otro lado también hemos realizado una gran integración continua, obteniendo un workflow con los siguientes jobs:
+* Ejecución de tests automáticamente: cada vez que se realiza un push o pull request a la rama main o rama develop, se ejecutan todos los tests.
+* Entrega continua (o despliegue continuo): cada vez que se realiza un push o pull request  a la rama main o rama develop se lanza una imagen docker a docker hub.
+En cuanto a test contamos tanto con pruebas unitarias y de API, como de pruebas de interfaz realizadas con Selenium en Python.
+Además, hemos conseguido desplegar la aplicación tanto en Vagrant, como en Docker, como en Google a través del siguiente enlace: www.enlace.com.
+
+En los siguientes apartados se dará más información sobre todo lo comentado anteriormente.
+
 
 # Descripción del sistema
 Los diferentes subsistemas que nuestro equipo de trabajo va a desarrollar como incremento a la herramienta de gestión de evidencias “Evidentia” son los expuestos en el punto anterior: 
