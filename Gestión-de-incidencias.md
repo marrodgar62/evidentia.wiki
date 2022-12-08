@@ -232,7 +232,7 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 
 
 ***
-* **ID:** 021
+* **ID:** 022
 * **Autor:** Mario Pérez Coronel
 * **Tipo:** Técnico
 * **Urgencia:** Alta
