@@ -273,3 +273,23 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Descripción:** A la hora de empezar a trabajar con el portátil no iniciaba e iba demasiado lento.
 * **Estado:** Resuelta
 * **Solución:** Decidí utilizar el ordenador de sobremesa donde funciona mucho mejor y para las defensa en las que se necesite cambio de codigo usare TeamViwer para realizar los cambios en el ordenador de casa.
+
+***
+* **ID:** 026
+* **Autor:** Mario Pérez Coronel
+* **Tipo:** Técnico
+* **Urgencia:** Media
+* **Título:** Problemas a la hora de utilizar Xampp.
+* **Descripción:** A la hora de iniciar el proyecto con Xampp no conseguimos que este funcionara.
+* **Estado:** Resuelta
+* **Solución:** Decidimos utilizar otro entorno, en este caso Docker.
+
+***
+* **ID:** 027
+* **Autor:** Mario Pérez Coronel
+* **Tipo:** Técnico
+* **Urgencia:** Media
+* **Título:** Problema con las pruebas de una incidencia.
+* **Descripción:** Creíamos que evidentia tenía una gestión formalizada para los archivos, pero es solo para los archivos de una evidencia.
+* **Estado:** Resuelta
+* **Solución:** Se ha creado un controlador exclusivamente para los archivos de una incidencia con su respectiva carpeta.
