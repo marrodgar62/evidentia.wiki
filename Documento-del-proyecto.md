@@ -2,7 +2,7 @@
 | Miembros del equipo  | Horas |   Commits   |  LoC    | Tests    | Issues | Incremento |
 | ------------- | ------------- | ------------- | ------------- |------------- |------------- |------------- |
 |[Garrido Rodríguez, Carlos](https://github.com/cargarrod12)  |  11  | 8 | 489 | 0 | 3 | Gestión de finanzas | 
-| [Mario Pérez Coronel](https://github.com/marpercor8) | 13  | 9 | 1003| 0 | 0 | Gestión de incidencias | 
+| [Mario Pérez Coronel](https://github.com/marpercor8) | 13  | 9 | 1003| 2 | 4 | Gestión de incidencias | 
 | [Reyes Madrid, Francisco](https://github.com/pacoreyes01)  | 20  | 2 | 320 | 0 | 1 | Gestión de tiempo | 
 | [Rodríguez Bejarano, Ramón](https://github.com/ramoonrb)  |  36  | 6 | 918 | 0 | 1 | Gestión de tiempo | 
 | [Rodríguez García, Mario](https://github.com/marrodgar62)  | 34  | 10 | 704| 0 | 1 | Gestión de incidencias | 
