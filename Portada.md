@@ -6,7 +6,7 @@
 # Miembros del equipo
 | Miembros del equipo  | Implicación |  
 | ------------- | ------------- | 
-| Garrido Rodríguez, Carlos | X  | 
+| [Garrido Rodríguez, Carlos](https://github.com/cargarrod12) | X  | 
 | Pérez Coronel, Mario | X  | 
 | Reyes Madrid, Francisco  | X  | 
 | Rodríguez Bejarano, Ramón  |  X  | 
