@@ -264,6 +264,7 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Solución:** Tras la investigación de docker y los comandos, nos dimos cuenta de que los nombres de los contenedores habían cambiado y los comandos estaban desactualizados.
 
 
+***
 * **ID:** 025
 * **Autor:** Carlos Garrido Rodriguez
 * **Tipo:** Técnico
