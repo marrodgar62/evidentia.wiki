@@ -240,3 +240,35 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Descripción:** Hemos tenido que instalar cada uno selenium por lo que no es nada automatico y ninguno lleva exactamente el mismo estanadar al hacer los test de vista. Esto provoca que cada uno lo ejecute de una manera y cada uno utilice dependias diferentes.
 * **Estado:** Resuelta
 * **Solución:** Se ha creado un script que a su vez se ha añadido en test.sh. Este descarga las dependencias en un entorno virtual temporal y ejecuta los test propios. Estos estan en la carpeta específica de los test de vista y cada archivo deber terminar en "*_test.py".
+
+
+***
+* **ID:** 023
+* **Autor:** Carlos Garrido Rodriguez
+* **Tipo:** Técnico
+* **Urgencia:** Alta
+* **Título:** Problemas instalación vagrant
+* **Descripción:** Siguiendo los pasos de la instalación de la wiki de evidentia aparecen múltiples errores que no podemos solucionar ni nos dejan desplegar la aplicación.
+* **Estado:** Resuelta
+* **Solución:** Tras horas y días de investigación entre todos juntos a través de internet, hemos encontrado la solución para arreglar los fallos inesperados. Los errores se debían a comandos incorrectos en la wiki del proyecto.
+
+
+***
+* **ID:** 024
+* **Autor:** Carlos Garrido Rodriguez
+* **Tipo:** Técnico
+* **Urgencia:** Alta
+* **Título:** Problemas con la instalación de docker
+* **Descripción:** Dada la incidencia anterior, contactamos con el creador de evidentia el cual nos pasó una guía para el despliegue en docker, sin embargo, los comandos nos daban errores.
+* **Estado:** Resuelta
+* **Solución:** Tras la investigación de docker y los comandos, nos dimos cuenta de que los nombres de los contenedores habían cambiado y los comandos estaban desactualizados.
+
+
+* **ID:** 025
+* **Autor:** Carlos Garrido Rodriguez
+* **Tipo:** Técnico
+* **Urgencia:** Alta
+* **Título:** Problema con el portátil.
+* **Descripción:** A la hora de empezar a trabajar con el portátil no iniciaba e iba demasiado lento.
+* **Estado:** Resuelta
+* **Solución:** Decidí utilizar el ordenador de sobremesa donde funciona mucho mejor y para las defensa en las que se necesite cambio de codigo usare TeamViwer para realizar los cambios en el ordenador de casa.
