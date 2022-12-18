@@ -46,7 +46,20 @@ Los diferentes subsistemas que nuestro equipo de trabajo va a desarrollar como i
 ![Beneficios laravel](https://kinsta.com/wp-content/uploads/2022/06/Laravel-features.png)
 
 El proyecto sigue el estilo arquitectónico Modelo-Vista-Controlador por lo que los diferentes subsistemas que el equipo de trabajo va a añadir como incremento al proyecto también contarán con dicho estilo arquitectónico.
-![Arquitectura laravel](https://www.kiwop.com/wp-content/uploads/2022/02/laravel-mvc.png) 
+![Arquitectura laravel](https://www.kiwop.com/wp-content/uploads/2022/02/laravel-mvc.png)
+
+A continuación se detallará el desarrollo de los diferentes incrementos realizados por el equipo:
+
+**Herramienta para la Gestión de Finanzas**
+Este incremento lo han desarrollado Carlos Garrido Rodriguez y Alvaro Ubeda Ruiz. Para este incremento se ha añadido los siguentes cambios:
+* Listado de Transacciones de cada Coordinador.
+* Listado de todas las Transacciones (Presidentes).
+* Creación de una Transacción por parte de los Coordinadores.
+* Exportar en formato XSLX, CSV y PDF las Transacciones propias de un Coordinador.
+* Exportar en formato XSLX, CSV y PDF todas las Transacciones realizadas en el sistema (Presidentes).
+* Aceptar una Transacción (Presidentes).
+* Rechazar una Transacción (Presidentes).
+
 
 # Visión global del proceso de desarrollo
 Para organizar el proyecto el equipo de trabajo, antes de empezar con el desarrollo de los diferentes incrementos, también actuó como equipo directivo. El equipo directivo se encargó de realizar diferentes reuniones en las que se definirá cómo se organizará el desarrollo del proyecto, la planificación de las tareas, comunicación del equipo, el estándar de los mensajes de commits, los estándares de código a seguir por el equipo de trabajo,la integración continua, herramienta de conteo de horas, despliegue, etcétera. A continuación se detallaran alguno de los puntos más importantes:
