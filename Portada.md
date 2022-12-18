@@ -9,7 +9,7 @@
 | [Garrido Rodríguez, Carlos](https://github.com/cargarrod12) | X  | 
 | [Pérez Coronel, Mario](https://github.com/cargarrod12) | X  | 
 | [Reyes Madrid, Francisco](https://github.com/frareymad) | 7.5  | 
-| Rodríguez Bejarano, Ramón  |  X  | 
+| Rodríguez Bejarano, Ramón  |  10  | 
 | [Rodríguez García, Mario](https://github.com/marrodgar62)  | X  | 
 | [Úbeda Ruiz, Álvaro](https://github.com/alvuberui) | 10  | 
 
