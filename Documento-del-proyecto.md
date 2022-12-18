@@ -106,7 +106,7 @@ Para este incremento se ha añadido los siguientes cambios:
 - Creación de una incidencia y adjuntar archivos en cada una de ellas. (Alumno)
 - Borrar una incidencia. (Alumno)
 - Cerrar una incidencia. (Coordinador o Profesor)
-- Exportar en formato XSLX, CSV y PDF las incidencias propias de un comité (coordinador), todas (profesor) o propias(alumno).
+- Exportar en formato XSLX, CSV y PDF las incidencias propias de un comité (coordinador), todas (profesor) o propias (alumno).
 
 ### Incidencia
 
