@@ -4,7 +4,6 @@
 * **Asignatura:** Evolución y Gestión de la Configuración
 
 # Miembros del grupo
-* Álvaro Úbeda Ruiz
 * [Pérez Coronel, Mario](https://github.com/marpercor8)
 * [Carlos Garrido Rodríguez](https://github.com/cargarrod12)
 * [Reyes Madrid, Francisco](https://github.com/pacoreyes01)
