@@ -52,6 +52,7 @@ El proyecto sigue el estilo arquitectónico Modelo-Vista-Controlador por lo que 
 A continuación se detallará el desarrollo de los diferentes incrementos realizados por el equipo:
 
 **Herramienta para la Gestión de Finanzas**
+
 Este incremento lo han desarrollado Carlos Garrido Rodriguez y Alvaro Ubeda Ruiz. Para este incremento se ha añadido los siguentes cambios:
 * Listado de Transacciones de cada Coordinador.
 * Listado de todas las Transacciones (Presidentes).
