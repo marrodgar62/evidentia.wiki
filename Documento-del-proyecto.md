@@ -36,6 +36,7 @@ En los siguientes apartados se dará más información sobre todo lo comentado a
 
 
 # Descripción del sistema
+
 Los diferentes subsistemas que nuestro equipo de trabajo va a desarrollar como incremento a la herramienta de gestión de evidencias “Evidentia” son los expuestos en el punto anterior: 
 
 * Herramienta para la gestión de incidencias.
