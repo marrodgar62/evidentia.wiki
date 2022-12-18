@@ -66,7 +66,7 @@ Este incremento lo han desarrollado Carlos Garrido Rodriguez y Alvaro Ubeda Ruiz
 
 Permite que un Coordinador de los diferentes comités de las jornadas innosoft pueda ver la lista de las transacciones que ha realizado durante las jornadas. Para ello se listan a través de la id del Coordinador a la que está asignada las transacciones.
 
-![Funcion Listado Coordinador](https://hdvirtual.us.es/discovirt/index.php/s/S4aNiP9R6bjayrY)
+![Funcion Listado Coordinador](https://hdvirtual.us.es/discovirt/index.php/s/S4aNiP9R6bjayrY/preview)
 
 
 # Visión global del proceso de desarrollo
