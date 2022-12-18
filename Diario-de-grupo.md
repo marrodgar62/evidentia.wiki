@@ -5,7 +5,7 @@
 
 # Miembros del grupo
 * [Pérez Coronel, Mario](https://github.com/marpercor8)
-* [Carlos Garrido Rodríguez](https://github.com/cargarrod12)
+* [Garrido Rodríguez,Carlos](https://github.com/cargarrod12)
 * [Reyes Madrid, Francisco](https://github.com/pacoreyes01)
 * [Rodríguez García, Mario](https://github.com/marrodgar62)
 * [Úbeda Ruiz, Álvaro](https://github.com/alvuberui)
