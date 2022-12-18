@@ -293,3 +293,13 @@ Para la gestión de incidencias se irán guardando en un registro de incidencias
 * **Descripción:** Creíamos que evidentia tenía una gestión formalizada para los archivos, pero es solo para los archivos de una evidencia.
 * **Estado:** Resuelta
 * **Solución:** Se ha creado un controlador exclusivamente para los archivos de una incidencia con su respectiva carpeta.
+
+***
+* **ID:** 028
+* **Autor:** Álvaro Úbeda Ruiz
+* **Tipo:** Técnico
+* **Urgencia:** Media
+* **Título:** Problema al incluir pruebas de vistas en github actions
+* **Descripción:** Está dando bastantes problemas el incluir la ejecucion de los tests de selenium con GitHub actions.
+* **Estado:** Resuelta
+* **Solución:** Finalmente, por falta de tiempo, hemos decidido no incluirlas.
