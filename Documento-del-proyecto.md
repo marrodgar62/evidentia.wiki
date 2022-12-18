@@ -51,7 +51,7 @@ El proyecto sigue el estilo arquitectónico Modelo-Vista-Controlador por lo que 
 
 A continuación se detallará el desarrollo de los diferentes incrementos realizados por el equipo:
 
-**Herramienta para la Gestión de Finanzas**
+## **Herramienta para la Gestión de Finanzas**
 
 Este incremento lo han desarrollado Carlos Garrido Rodriguez y Alvaro Ubeda Ruiz. Para este incremento se ha añadido los siguentes cambios:
 * Listado de Transacciones de cada Coordinador.
@@ -61,6 +61,12 @@ Este incremento lo han desarrollado Carlos Garrido Rodriguez y Alvaro Ubeda Ruiz
 * Exportar en formato XSLX, CSV y PDF todas las Transacciones realizadas en el sistema (Presidentes).
 * Aceptar una Transacción (Presidentes).
 * Rechazar una Transacción (Presidentes).
+
+### Listado de Transacciones Coordinador
+
+Permite que un Coordinador de los diferentes comités de las jornadas innosoft pueda ver la lista de las transacciones que ha realizado durante las jornadas. Para ello se listan a través de la id del Coordinador a la que está asignada las transacciones.
+
+[Funcion Listado Coordinador](https://hdvirtual.us.es/discovirt/index.php/s/S4aNiP9R6bjayrY)
 
 
 # Visión global del proceso de desarrollo
