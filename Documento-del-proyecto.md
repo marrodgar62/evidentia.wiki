@@ -6,7 +6,7 @@
 | [Reyes Madrid, Francisco](https://github.com/pacoreyes01)  | 45  | 6 | 700 | 0 | 1 | Gestión de tiempo | 
 | [Rodríguez Bejarano, Ramón](https://github.com/ramoonrb)  |  45  | 14 | 1173 | 0 | 1 | Gestión de tiempo | 
 | [Rodríguez García, Mario](https://github.com/marrodgar62)  | 44  | 10 | 783| 0 | 1 | Gestión de incidencias | 
-| [Úbeda Ruiz, Álvaro](https://github.com/alvuberui)  | 45 | 23 | 1075 | 8 | 1 | Gestión de finanzas |
+| [Úbeda Ruiz, Álvaro](https://github.com/alvuberui)  | 45 | 17 | 1654 | 9 | 1 | Gestión de finanzas |
 
 # Integración con otros equipos
 Al tratarse de un proyecto innosoft, no nos integraremos con ningún otro grupo de proyecto, sin embargo, deberemos integrar nuestros incrementos con el código ya hecho del proyecto heredado.
