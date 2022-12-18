@@ -96,7 +96,7 @@ Este cambio permite a los presidentes de las jornadas decidir qué transacciones
 
 Cada función recibe la id de la transición a la que se le desea modificar el estado, se le cambia por la acción que se haya realizado y, posteriormente, se guarda, mostrando un mensaje de éxito si todo ha ocurrido correctamente.
 
-# Herramienta para la gestion de incidencias
+## Herramienta para la gestion de incidencias
 Este incremento ha sido creado por Mario Pérez Coronel y Mario Rodriguez García.
 Para este incremento se ha añadido los siguientes cambios:
 
@@ -106,11 +106,11 @@ Para este incremento se ha añadido los siguientes cambios:
 - Cerrar una incidencia. (Coordinador o Profesor)
 - Exportar en formato XSLX, CSV y PDF las incidencias propias de un comite (coordinador), todas (profesor) o propias(alumno).
 
-## Incidencia
+### Incidencia
 
 Una incidencia será un texto donde se explique la incidencia que se haya tenido, un titulo que lo resuma y de forma opcional se podra adjuntar archivos a esta.
 
-### Estas pueden tener el estado:
+#### Estas pueden tener el estado:
 - Pendiente: Todavia la persona que lo supervisa no ha tenido en cuenta esta incidencia.
 - En Revision: La persona que lo supervisa ha visto la incidencia y esta en proceso de solución.
 - Cerrada: La solución o conclusion de esta se escribira al alumno dado por cerrada la incidencia.
@@ -118,20 +118,20 @@ Una incidencia será un texto donde se explique la incidencia que se haya tenido
 
 ![Image text](https://hdvirtual.us.es/discovirt/index.php/s/MFFaoCQsDtwiDXM/preview)
 
-## Listado de incidencias 
+### Listado de incidencias 
 
-### Supervisadores
+#### Supervisadores
 
 Tenemos los roles que supervisan tanto el profesor como el presidente del comite. Este de manera que de una manera predeterminada el que supervisa las incidencia sea el coordinador pero si algo pasa a ser mas grave podria delegar esta supervisión al profesor.
 
 Estos tendran un filtrado de estado pendiente, en revision, y cerrada.
 
-### Alumnos
+#### Alumnos
 Por otro lado cualquier alumno puede listar todas sus incidencias, donde podra elminarla si todavia no esta en revision y podra acceder tambiena su visualizado.
 
 ![Image text](https://hdvirtual.us.es/discovirt/index.php/s/J8z9dra36kw6TKa/preview)
 
-## Exportar el listado
+### Exportar el listado
 
 Todas las opciones que nos permite el listado se puede exportar tanto en csv, pdf, xlsx.
 
