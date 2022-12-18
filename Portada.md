@@ -11,7 +11,7 @@
 | Reyes Madrid, Francisco  | X  | 
 | Rodríguez Bejarano, Ramón  |  X  | 
 | [Rodríguez García, Mario](https://github.com/marrodgar62)  | X  | 
-| [Úbeda Ruiz, Álvaro](https://github.com/alvuberui) | X  | 
+| [Úbeda Ruiz, Álvaro](https://github.com/alvuberui) | 10  | 
 
 # Enlaces de interés
 * [Aplicación desplegada](http://34.175.179.213/21/login)
