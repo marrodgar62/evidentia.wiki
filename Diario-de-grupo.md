@@ -37,6 +37,10 @@
 * Acta 2022-06:
   * Acuerdo 2022-06-01: acuerdo para decidir que integración continua realizar.
   * Acuerdo 2022-06-02: acuerdo para decidir como implementar los tests.
+* Acta 2022-07:
+  * Acuerdo 2022-06-01: acuerdo para el arreglo de bugs y merges para el m3.
+* Acta 2022-08:
+  * Acuerdo 2022-06-01: acuerdo para realizar la entrega de m3.
 
 
 
