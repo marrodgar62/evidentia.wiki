@@ -12,11 +12,11 @@
 * [Úbeda Ruiz, Álvaro](https://github.com/alvuberui)
 
 # Resumen total de las reuniones del grupo
-* **Total de reuniones:** 6
+* **Total de reuniones:** 8
 * **Total de reuniones presenciales:** 2
-* **Total de reuniones virtuales:** 4
+* **Total de reuniones virtuales:** 6
 * **Tiempo total empleado en reuniones presenciales:** 50 minutos
-* **Tiempo total empleado en reuniones virtuales:** 7 horas
+* **Tiempo total empleado en reuniones virtuales:** 12 horas
 
 # Acta de acuerdos de las reuniones en las que tomaron decisiones importantes
 * Acta 2022-01:
