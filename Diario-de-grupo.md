@@ -7,7 +7,7 @@
 * [Pérez Coronel, Mario](https://github.com/marpercor8)
 * [Garrido Rodríguez,Carlos](https://github.com/cargarrod12)
 * [Reyes Madrid, Francisco](https://github.com/pacoreyes01)
-* [Rodríguez Bejarano, Ramón](https://github.com/ramoonrb))
+* [Rodríguez Bejarano, Ramón](https://github.com/ramoonrb)
 * [Rodríguez García, Mario](https://github.com/marrodgar62)
 * [Úbeda Ruiz, Álvaro](https://github.com/alvuberui)
 
