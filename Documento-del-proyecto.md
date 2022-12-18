@@ -69,6 +69,33 @@ Permite que un Coordinador de los diferentes comités de las jornadas innosoft p
 ![Funcion Listado Coordinador](https://hdvirtual.us.es/discovirt/index.php/s/S4aNiP9R6bjayrY/preview)
 
 
+### Listado de Transacciones Presidente
+
+Permite que los presidentes puedan llevar un control de todas las transacciones realizadas durante las jornadas. Para ello se listan todas las transacciones sin tener en cuenta ningún criterio ya que se necesitan listar todas.
+
+![Funcion Listado Presindete](https://hdvirtual.us.es/discovirt/index.php/s/k9pjyfYXXAgGHTX/preview)
+
+### Exportar listado de Transacciones
+
+En este punto se detallarán los dos referidos a la exportación de las transacciones ya que se realizan en la misma función. Esto permite tanto a Coordinadores como a Presidentes tener un documento donde se encuentren las transacciones realizadas.
+
+![Funcion Exportado Trasaccion](https://hdvirtual.us.es/discovirt/index.php/s/yPk8aRKoDPkcYA5/preview)
+
+Como se puede ver esta función recibe unos parámetros de $type, que hace referencia a si la función es llamada por un Coordinador o un Presidente, y $ext, que hace referencia al formato en el que se debe de exportar la lista de las transacciones. Una vez comprobado que los parámetros han sido bien introducidos se procede a crear un una TransactionExport con el tipo que se ha especificado en el parámetro $type y se descargara en el formato también antes mencionado con el parámetro $ext.
+
+![TransactionExport](https://hdvirtual.us.es/discovirt/index.php/s/ZZmaNrbzb7XPXSe/preview)
+![TransactionExport2](https://hdvirtual.us.es/discovirt/index.php/s/JjYtStkcX9jTWYP/preview)
+
+La clase TransaccionExport recibe el tipo y comprueba que el usuario que solicita la exportación tiene los permisos necesarios para cada uno de los tipos. Según el tipo recibido listará todas las transacciones o solo las del coordinador que la solicita y, a partir de las transacciones crea la colección de transacciones con todos los datos que tiene cada transacción.
+
+### Aceptar/Rechazar una Transacción (Presidente)
+
+Este cambio permite a los presidentes de las jornadas decidir qué transacciones aprobar o rechazar. Se realiza desde la lista de todas las transacciones en la que las Transacciones que tengan un estado de ¨Pendiente¨ tendrán un par de botones disponibles ¨Aceptar¨ o ¨Rechazar¨ para poder realizar dichas funciones.
+
+![Rechazar/Aceptar Funciones](https://hdvirtual.us.es/discovirt/index.php/s/zBDNfnQNqsy5Nee/preview)
+
+Cada función recibe la id de la transición a la que se le desea modificar el estado, se le cambia por la acción que se haya realizado y, posteriormente, se guarda, mostrando un mensaje de éxito si todo ha ocurrido correctamente.
+
 # Visión global del proceso de desarrollo
 Para organizar el proyecto el equipo de trabajo, antes de empezar con el desarrollo de los diferentes incrementos, también actuó como equipo directivo. El equipo directivo se encargó de realizar diferentes reuniones en las que se definirá cómo se organizará el desarrollo del proyecto, la planificación de las tareas, comunicación del equipo, el estándar de los mensajes de commits, los estándares de código a seguir por el equipo de trabajo,la integración continua, herramienta de conteo de horas, despliegue, etcétera. A continuación se detallaran alguno de los puntos más importantes:
 
