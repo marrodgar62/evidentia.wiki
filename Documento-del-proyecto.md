@@ -5,7 +5,7 @@
 | [Mario Pérez Coronel](https://github.com/marpercor8) | 39  | 9 | 1003| 2 | 4 | Gestión de incidencias | 
 | [Reyes Madrid, Francisco](https://github.com/pacoreyes01)  | 45  | 6 | 700 | 0 | 1 | Gestión de tiempo | 
 | [Rodríguez Bejarano, Ramón](https://github.com/ramoonrb)  |  36  | 6 | 918 | 0 | 1 | Gestión de tiempo | 
-| [Rodríguez García, Mario](https://github.com/marrodgar62)  | 34  | 10 | 704| 0 | 1 | Gestión de incidencias | 
+| [Rodríguez García, Mario](https://github.com/marrodgar62)  | 44  | 10 | 783| 0 | 1 | Gestión de incidencias | 
 | [Úbeda Ruiz, Álvaro](https://github.com/alvuberui)  | 45 | 23 | 1075 | 8 | 1 | Gestión de finanzas |
 
 # Integración con otros equipos
