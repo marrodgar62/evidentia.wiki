@@ -3,7 +3,7 @@
 | ------------- | ------------- | ------------- | ------------- |------------- |------------- |------------- |
 |[Garrido Rodríguez, Carlos](https://github.com/cargarrod12)  |  65  | 11 | 1628 | 6 | 1 | Gestión de finanzas | 
 | [Mario Pérez Coronel](https://github.com/marpercor8) | 62  | 26 | 2100 | 6 | 1 | Gestión de incidencias | 
-| [Reyes Madrid, Francisco](https://github.com/pacoreyes01)  | 45  | 6 | 700 | 0 | 1 | Gestión de tiempo | 
+| [Reyes Madrid, Francisco](https://github.com/pacoreyes01)  | 60  | 6 | 700 | 0 | 1 | Gestión de tiempo | 
 | [Rodríguez Bejarano, Ramón](https://github.com/ramoonrb)  |  63 | 14 | 1831| 6 | 1 | Gestión de tiempo | 
 | [Rodríguez García, Mario](https://github.com/marrodgar62)  | 61  | 11 | 815| 5 | 1 | Gestión de incidencias | 
 | [Úbeda Ruiz, Álvaro](https://github.com/alvuberui)  | 66 | 17 | 1654 | 9 | 1 | Gestión de finanzas |
